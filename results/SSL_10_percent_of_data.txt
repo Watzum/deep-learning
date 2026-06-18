@@ -1,0 +1,42 @@
+CIFAR10 Experiment Results - 20260618_174529
+
+Parameters:
+- epochs: 200
+- batch_size: 128
+- learning_rate: 0.01
+- device: cuda
+- model: ResNet18
+- optimizer_class: SGD
+- optimizer_parameters: {'lr': 0.01, 'momentum': 0.9, 'dampening': 0, 'weight_decay': 0.000125, 'nesterov': False, 'maximize': False, 'foreach': None, 'differentiable': False, 'fused': None}
+- best_validation_accuracy: 83.4
+- best_model_path: results\resnet_cifar10_ssl_best_model.pt
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       plane       0.80      0.83      0.82      1000
+         car       0.92      0.92      0.92      1000
+        bird       0.81      0.66      0.72      1000
+         cat       0.73      0.53      0.62      1000
+        deer       0.71      0.88      0.78      1000
+         dog       0.71      0.76      0.74      1000
+        frog       0.84      0.86      0.85      1000
+       horse       0.86      0.86      0.86      1000
+        ship       0.84      0.93      0.88      1000
+       truck       0.90      0.88      0.89      1000
+
+    accuracy                           0.81     10000
+   macro avg       0.81      0.81      0.81     10000
+weighted avg       0.81      0.81      0.81     10000
+
+Confusion Matrix:
+[[835   4  20  10  20   2   6   8  79  16]
+ [ 17 917   3   1   2   3   2   1  18  36]
+ [ 74   0 655  36 107  40  50  24  10   4]
+ [ 30   4  43 534  75 192  64  28  19  11]
+ [  8   1  23  12 880  16  20  39   1   0]
+ [  7   2  29  83  63 762  16  28   7   3]
+ [ 12   1  16  21  61  16 863   3   5   2]
+ [ 16   2  11  24  36  32   7 856   8   8]
+ [ 27  16   5   3   1   2   2   1 930  13]
+ [ 21  45   5   7   2   5   3   4  26 882]]
