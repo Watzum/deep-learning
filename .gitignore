@@ -1,1 +1,3 @@
-data
+data/
+splits/
+.DS_Store
