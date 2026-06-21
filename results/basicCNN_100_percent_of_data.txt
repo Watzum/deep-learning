@@ -1,0 +1,43 @@
+CIFAR ResNet Baseline Experiment Results - 20260621_190319
+
+Parameters:
+- epochs: 150
+- batch_size: 128
+- learning_rate: 0.0
+- device: cuda
+- model: BasicCNN
+- best_validation_accuracy: 80.32323232323232
+- best_model_path: results\resnet_cifar10_cnn_best_model_20260621_190319.pt
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       plane       0.81      0.81      0.81      1000
+         car       0.90      0.87      0.89      1000
+        bird       0.74      0.72      0.73      1000
+         cat       0.65      0.65      0.65      1000
+        deer       0.78      0.80      0.79      1000
+         dog       0.70      0.71      0.70      1000
+        frog       0.83      0.86      0.85      1000
+       horse       0.84      0.81      0.83      1000
+        ship       0.86      0.89      0.88      1000
+       truck       0.87      0.86      0.87      1000
+
+    accuracy                           0.80     10000
+   macro avg       0.80      0.80      0.80     10000
+weighted avg       0.80      0.80      0.80     10000
+
+Confusion Matrix:
+[[805  12  46  15  12   5  11  13  57  24]
+ [ 20 873   2   5   1   4   7   3  27  58]
+ [ 40   5 721  56  45  51  45  16  13   8]
+ [ 21   5  56 650  46 128  45  31   9   9]
+ [ 12   2  45  42 803  24  25  36   7   4]
+ [ 10   0  34 140  37 707  26  42   3   1]
+ [  5   4  40  45  22  18 861   2   2   1]
+ [  8   3  17  31  48  61   7 813   2  10]
+ [ 47  15  11  10   3   2   3   4 890  15]
+ [ 21  53   7   7   7   6   4  10  20 865]]
+CONFIG: - seed: 72
+- validation_fraction: 0.1
+- label_budgets: 0.99
