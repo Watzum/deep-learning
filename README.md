@@ -4,7 +4,7 @@ How well can we classify images when only **1–10 % of the training data is lab
 This project compares a supervised baseline with a **FixMatch-style semi-supervised** approach on CIFAR-10 and also analyses how well the models' confidence is **calibrated**.
 
 > Course project (Deep Learning, TU Wien) by **Martin Miedl, Emil Watz and Maksim Romanov**.
-> Full report: [`report/Label-Efficient_Image_Classification.pdf`](report/Label-Efficient_Image_Classification.pdf)
+> 📄 Full report: [`report/Label-Efficient_Image_Classification.pdf`](report/Label-Efficient_Image_Classification.pdf)
 
 ---
 
